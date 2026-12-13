@@ -23,14 +23,17 @@ nabobo@brasil:~$ whoami
 nabobo@brasil:~$ cat about.txt
 [PT] Transformo problemas chatos em scripts, APIs e dashboards.
      Já fiz bots de trade, scrapers, integrações, SaaS e agentes de IA.
+     Agora também apps para Fire TV e um jogo de luta na Unreal.
 [EN] I turn boring problems into scripts, APIs and dashboards.
      So far: trading bots, scrapers, integrations, SaaS and AI agents.
+     Lately: Fire TV apps and a fighting game in Unreal Engine.
 
 nabobo@brasil:~$ ls ~/skills
-automation/   apis/   data-science/   ai-agents/   web/   devops/   game-mods/
+automation/   apis/   data-science/   ai-agents/   web/   devops/
+smart-tv/   game-dev/   game-mods/
 
 nabobo@brasil:~$ uptime
-> up since 2023, 45+ repos, 0 bugs (que eu saiba)
+> up since 2023, 55+ repos, 0 bugs (que eu saiba)
 
 nabobo@brasil:~$ ./hire_me.sh --mode=collab
 [ OK ] aberto a freelas e parcerias · open to freelance and collabs
@@ -44,8 +47,9 @@ class NAbobo101:
 
     def __init__(self):
         self.location   = "Brasil 🇧🇷"
-        self.languages  = ["Python", "TypeScript", "JavaScript", "PHP", "Lua", "SQL", "PowerShell"]
-        self.web        = ["React", "Next.js", "Node.js", "FastAPI", "Flask"]
+        self.languages  = ["Python", "TypeScript", "JavaScript", "C++", "PHP", "Lua", "SQL", "PowerShell"]
+        self.web        = ["React", "Next.js", "Node.js", "FastAPI", "Flask", "WordPress"]
+        self.tv_games   = ["React Native (Vega OS)", "Unreal Engine 5", "Jellyfin"]
         self.data_ai    = ["Pandas", "Streamlit", "LLMs", "AI Agents", "Web Scraping"]
         self.databases  = ["PostgreSQL", "MySQL", "Prisma"]
         self.devops     = ["Docker", "Linux", "GitHub Actions", "Grafana"]
@@ -73,6 +77,7 @@ me = NAbobo101()
 <img src="https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=3776AB"/>
 <img src="https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=3178C6"/>
 <img src="https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E"/>
+<img src="https://img.shields.io/badge/C++-0d1117?style=for-the-badge&logo=cplusplus&logoColor=00599C"/>
 <img src="https://img.shields.io/badge/PHP-0d1117?style=for-the-badge&logo=php&logoColor=777BB4"/>
 <img src="https://img.shields.io/badge/Lua-0d1117?style=for-the-badge&logo=lua&logoColor=2C2D72"/>
 <img src="https://img.shields.io/badge/SQL-0d1117?style=for-the-badge&logo=databricks&logoColor=00ff41"/>
@@ -87,6 +92,13 @@ me = NAbobo101()
 <img src="https://img.shields.io/badge/FastAPI-0d1117?style=for-the-badge&logo=fastapi&logoColor=009688"/>
 <img src="https://img.shields.io/badge/Flask-0d1117?style=for-the-badge&logo=flask&logoColor=white"/>
 <img src="https://img.shields.io/badge/REST_APIs-0d1117?style=for-the-badge&logo=postman&logoColor=FF6C37"/>
+<img src="https://img.shields.io/badge/WordPress-0d1117?style=for-the-badge&logo=wordpress&logoColor=21759B"/>
+
+<h4>📺 TV & Games</h4>
+<img src="https://img.shields.io/badge/React_Native-0d1117?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/Fire_TV-0d1117?style=for-the-badge&logo=amazonfiretv&logoColor=FF9900"/>
+<img src="https://img.shields.io/badge/Unreal_Engine-0d1117?style=for-the-badge&logo=unrealengine&logoColor=white"/>
+<img src="https://img.shields.io/badge/Jellyfin-0d1117?style=for-the-badge&logo=jellyfin&logoColor=AA5CC3"/>
 
 <h4>🧠 Dados & IA · Data & AI</h4>
 <img src="https://img.shields.io/badge/Pandas-0d1117?style=for-the-badge&logo=pandas&logoColor=E70488"/>
@@ -127,11 +139,21 @@ me = NAbobo101()
 
 | 📂 Projeto | 🛠️ Stack | 📝 O que faz · What it does |
 |---|---|---|
+| [**BushidoGP**](https://github.com/NAbobo101/BushidoGP) | `Unreal Engine 5` `C++` `GAS` | Jogo de MMA vale-tudo no estilo da era de ouro japonesa: ringue de cordas, Grand Prix numa noite, MetaHumans · Old-school Japanese-style MMA game with a one-night Grand Prix |
+| [**palavras**](https://github.com/NAbobo101/palavras) | `C++` `React Native` `WebSocket` | Jogo de festa em que a Fire TV é o servidor e o celular vira controle pelo QR code · Party game: the Fire TV hosts, phones join via QR code and play |
+| [**jellyfin-vega**](https://github.com/NAbobo101/jellyfin-vega) | `React Native` `TypeScript` `HLS` | Cliente Jellyfin nativo para Fire TV com Vega OS: legendas próprias, pular introdução, próximo episódio · Native Jellyfin client for Vega OS Fire TV |
+| [**jellyfin-ondemand**](https://github.com/NAbobo101/jellyfin-ondemand) | `Python` `Docker` `qBittorrent` | Catálogo do Jellyfin que só baixa quando você aperta play, e toca enquanto baixa · A Jellyfin catalog that downloads only when you press play |
+| [**humanizer-ptbr**](https://github.com/NAbobo101/humanizer-ptbr) | `AI Agents` `Python` | Skill que tira as marcas de texto escrito por IA, adaptada ao português · Agent skill that strips AI-writing tells, tuned for pt-BR |
+| [**pz-world-share**](https://github.com/NAbobo101/pz-world-share) | `Python` `Git` | Revezamento de host para Project Zomboid, com backup no GitHub e lock contra dois hosts · PZ multiplayer host relay with GitHub backup and locking |
+| [**skill_programing**](https://github.com/NAbobo101/skill_programing) | `AI Agents` `Claude Code` | 12 clássicos de programação virando agent skills · 12 programming classics distilled into AI agent skills |
 | [**login-api**](https://github.com/NAbobo101/login-api) | `Python` `REST` | API de login aberta · Open & free basic auth API |
 | [**tabnews-clone**](https://github.com/NAbobo101/tabnews-clone) | `Next.js` `Node.js` `PostgreSQL` | Clone do TabNews para estudo · Study clone of TabNews |
-| [**Prediction-LLM**](https://github.com/NAbobo101/Prediction-LLM) | `Python` `LLMs` | Previsões usando modelos de linguagem · Predictions with LLMs |
 | [**tennis_db**](https://github.com/NAbobo101/tennis_db) | `Python` `SQL` `IA` | Base de dados de tênis + IA · Tennis database with AI |
-| [**skill_programing**](https://github.com/NAbobo101/skill_programing) | `AI Agents` `Claude Code` | 12 clássicos de programação virando agent skills · 12 programming classics distilled into AI agent skills |
+| 🔒 **chatbot-atendimento-whatsapp** | `Python` `WhatsApp Cloud API` `LLMs` | SaaS de atendimento no WhatsApp que responde como gente e passa para um especialista quando precisa · Human-sounding WhatsApp support SaaS with hand-off to a person |
+| 🔒 **MyCloudGaming** | `React Native` `Sunshine` `WebSocket` | Game streaming do PC para a Fire TV, com o controle lido nativamente · PC-to-Fire TV game streaming with native controller input |
+| 🔒 **charge_map** | `Python` `OpenStreetMap` `JavaScript` | Mapa unificado de eletropostos do Brasil, com estudo de viabilidade · Unified EV charging map for Brazil |
+| 🔒 **My_webmedia** | `Python` `Postgres` `Redis` `CQRS` | Rede social de conteúdo com feed pré-computado e recomendação, pensada para escala · Content social network with precomputed feed and recommendations |
+| 🔒 **inloft (site, testes, manual)** | `WordPress` `WooCommerce` `PHP` `Playwright` | Loja de móveis inteligentes com plugins próprios, testes automatizados e portão de deploy · Furniture e-shop with custom plugins, test suite and deploy gate |
 | 🔒 **trade_bot** | `Python` `Exchanges API` | Bot de trade BTC/ETH · Crypto trading bot |
 | 🔒 **ftv-app / Saas-ftv-app** | `TypeScript` `React` `Python` | SaaS de futevôlei · Footvolley SaaS platform |
 | 🔒 **pelada-api** | `TypeScript` `Node.js` `Prisma` | API de gestão de peladas · Pickup soccer manager API |
@@ -140,7 +162,6 @@ me = NAbobo101()
 | 🔒 **integracao-shopify-api** | `Python` `Shopify API` | Integração de e-commerce com dashboard e entrega · E-commerce integration |
 | 🔒 **Stellar-api-cruzamento** | `Python` `IBGE API` | Cruza CEP × Censo BR para conhecer o público do e-comerce · ZIP code × Brazilian census to know more about the costumers |
 | 🔒 **sim_bet** | `Python` `Data` | Simula apostas em mercados reais sem gastar dinheiro · Bets on real markets without spending money |
-| 🔒 **pz-world-share** | `Python` `Lua` `Git` | Revezamento de host p/ Project Zomboid · PZ multiplayer host relay |
 
 ---
 
